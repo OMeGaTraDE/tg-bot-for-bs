@@ -4,8 +4,8 @@ import sqlite3
 import brawlstats
 import time
 
-bot = telebot.TeleBot('8456672381:AAGRphBlwwS1uhHIep8MHGTcHiDsy2uwSsw')
-client = brawlstats.Client("eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiIsImtpZCI6IjI4YTMxOGY3LTAwMDAtYTFlYi03ZmExLTJjNzQzM2M2Y2NhNSJ9.eyJpc3MiOiJzdXBlcmNlbGwiLCJhdWQiOiJzdXBlcmNlbGw6Z2FtZWFwaSIsImp0aSI6IjI1YjQ1ZTU2LWFiOGMtNGNkOS1iMzFmLTZhY2Q5YWU2Y2QzNyIsImlhdCI6MTc4MDMyOTY5OCwic3ViIjoiZGV2ZWxvcGVyLzU2NmNlMDE3LTY0ZjAtZjRlZC04ODk1LWFlZDlhMDFkOGZlZiIsInNjb3BlcyI6WyJicmF3bHN0YXJzIl0sImxpbWl0cyI6W3sidGllciI6ImRldmVsb3Blci9zaWx2ZXIiLCJ0eXBlIjoidGhyb3R0bGluZyJ9LHsiY2lkcnMiOlsiNS4yNTMuNjYuMTMiXSwidHlwZSI6ImNsaWVudCJ9XX0.hiPgaNJGz3qffWFAAFN7Bhu0g8BEWQWNOG6fLByoqH7jb5LOntlQOFoooBgGncCJC6sGQQYG5i2H4un2Rit57g", syns = True)
+bot = telebot.TeleBot('token')
+client = brawlstats.Client("Token", syns = True)
 
 
 connection = sqlite3.connect('brawl_stars_database.db', check_same_thread=False)
